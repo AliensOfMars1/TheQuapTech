@@ -37,7 +37,7 @@ const applyTheme = (theme) => {
   document.body.classList.toggle("dark-theme", theme !== "light-theme");
   themeToggleBtn?.classList.toggle("active", theme === "light-theme");
 };
-const savedTheme = localStorage.getItem("theme") || "dark-theme";
+const savedTheme = localStorage.getItem("theme") || "light-theme";
 applyTheme(savedTheme);
 themeToggleBtn?.addEventListener("click", () => {
   const nextTheme = document.body.classList.contains("dark-theme") ? "light-theme" : "dark-theme";
