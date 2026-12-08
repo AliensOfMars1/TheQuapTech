@@ -1,0 +1,769 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Prince Anane's developer portfolio, company name: TheQuapTech,  showcasing technical skills, projects, and contact information.">
+
+  <title>TheQuapTech Development Hub</title>
+
+  <link rel="shortcut icon" href="{{ url_for('static', filename='images/logo.png') }}">
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body class="dark-theme" id="top">
+
+<!-- HEADER -->
+<header class="header" data-header>
+  <div class="container">
+
+    <h1 class="h1 logo">
+      <a href="#home" aria-label="TheQuapTech home">
+        <img
+          src="{{ url_for('static', filename='images/logo.png') }}"
+          alt="TheQuapTech logo"
+          class="logo-img logo-img--dark"
+        >
+        <img
+          src="{{ url_for('static', filename='images/logo1.png') }}"
+          alt="TheQuapTech logo"
+          class="logo-img logo-img--light"
+        >
+      </a>
+    </h1>
+
+    <div class="navbar-actions">
+
+      <select name="language" id="lang" aria-label="Select language">
+        <option value="en">En</option>
+      </select>
+
+      <button class="theme-btn" aria-label="Change Theme" title="Change Theme" data-theme-btn>
+        <span class="icon"></span>
+      </button>
+
+    </div>
+
+    <button class="nav-toggle-btn" aria-label="Toggle Menu" title="Toggle Menu" data-nav-toggle-btn>
+      <span class="one"></span>
+      <span class="two"></span>
+      <span class="three"></span>
+    </button>
+
+    <nav class="navbar" data-navbar>
+      <ul class="navbar-list">
+        <li><a href="#home" class="navbar-link">Home</a></li>
+        <li><a href="#about" class="navbar-link">About</a></li>
+        <li><a href="#skills" class="navbar-link">Skills</a></li>
+        <li><a href="#portfolio" class="navbar-link">Portfolio</a></li>
+        <li><a href="#contact" class="navbar-link">Contact</a></li>
+      </ul>
+    </nav>
+
+  </div>
+</header>
+
+
+<main>
+<article class="container">
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+
+    <figure class="hero-banner">
+      <img
+        src="{{ url_for('static', filename='images/hero2.png') }}"
+        alt="Prince Anane"
+        class="hero-image"
+      >
+    </figure>
+
+    <div class="hero-content">
+      <h2 class="h2 hero-title">Full-Stack Developer</h2>
+      <a href="#contact" class="btn btn-primary">Contact me</a>
+    </div>
+
+  </section>
+
+  <!-- STATS SECTION -->
+  <section class="stats" id="stats">
+
+    <ul class="stats-list">
+
+      <li>
+        <a href="#about" class="stats-card">
+          <div class="card-icon">
+            <img src="https://i.postimg.cc/x1TWtf69/stats-card-icon-1.png" alt="">
+          </div>
+          <h2 class="h2 card-title">
+            3+
+            <strong>Years of Experience</strong>
+          </h2>
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+        </a>
+      </li>
+
+      <li>
+        <a href="#portfolio" class="stats-card">
+          <div class="card-icon">
+            <img src="https://i.postimg.cc/q7ByNYBb/stats-card-icon-2.png" alt="">
+          </div>
+          <h2 class="h2 card-title">
+            12+
+            <strong>Completed Projects</strong>
+          </h2>
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+        </a>
+      </li>
+
+      <li>
+        <a href="#contact" class="stats-card">
+          <div class="card-icon">
+            <img src="https://i.postimg.cc/hj6d3tL6/stats-card-icon-3.png" alt="">
+          </div>
+          <h2 class="h2 card-title">
+            9+
+            <strong>Happy Clients</strong>
+          </h2>
+          <ion-icon name="chevron-forward-outline"></ion-icon>
+        </a>
+      </li>
+
+    </ul>
+
+  </section>
+
+
+  <!-- ABOUT SECTION -->
+  <section class="about" id="about">
+
+    <figure class="about-banner">
+      <img
+        src="{{ url_for('static', filename='images/hero1.png') }}"
+        alt="About Prince Anane"
+        class="about-image"
+      >
+    </figure>
+
+    <div class="about-content section-content">
+
+      <p class="section-subtitle">About me</p>
+
+      <h2 class="h2 section-title">
+        Need a Product? Get in Touch!
+      </h2>
+
+      <p class="section-text">
+        Hi, I'm Prince Anane. I'm a full-stack developer passionate
+        about creating clean web applications and software with
+        intuitive functionality. I enjoy solving problems by building
+        creative solutions. I'm always curious about learning new
+        skills, tools and concepts. I work on solo full-stack projects mostly and sometimes
+        I collaborate with teams using source control and project  management tools.
+      </p>
+
+    </div>
+
+    <div class="btn-group">
+      <a class="btn btn-secondary" href="#contact">Hire me</a>
+
+      <a
+        class="btn btn-primary"
+        href="{{ url_for('static', filename='files/cv.pdf') }}"
+        download       
+      >
+        Download CV
+      </a>
+    </div>
+
+  </section>
+
+
+  <!-- SKILLS AND TOOLS SECTION -->
+  <section class="skills" id="skills">
+
+    <div class="skills-content section-content">
+
+      <p class="section-subtitle">My Skills</p>
+
+      <h2 class="h2 section-title">
+        What my Programming Skills Include
+      </h2>
+
+      <p class="section-text">
+        I develop simple, intuitive and responsive user interfaces
+        that help people get things done with less effort and time.
+      </p>
+
+      <div class="skills-toggle" data-toggle-box>
+        <button class="toggle-btn active" data-toggle-btn>Skills</button>
+        <button class="toggle-btn" data-toggle-btn>Tools</button>
+      </div>
+
+    </div>
+
+
+    <div class="skills-box" data-skills-box>
+
+      <!-- SKILLS LIST -->
+      <ul class="skills-list">
+
+        <li>
+          <div class="skills-card">
+            <div class="tooltip">HTML5</div>
+            <div class="card-icon">
+              <img src="https://i.postimg.cc/90cYBMc2/html5.png" alt="HTML5">
+            </div>
+          </div>
+        </li>
+
+        <li>
+          <div class="skills-card">
+            <div class="tooltip">CSS3</div>
+            <div class="card-icon">
+              <img src="https://i.postimg.cc/cCDwMBD7/css3.png" alt="CSS3">
+            </div>
+          </div>
+        </li>
+
+        <li>
+          <div class="skills-card">
+            <div class="tooltip">JavaScript</div>
+            <div class="card-icon">
+              <img src="https://i.postimg.cc/htmQfnq1/javascript.png" alt="JavaScript">
+            </div>
+          </div>
+        </li>
+
+        <li>
+          <div class="skills-card">
+            <div class="tooltip">jQuery</div>
+            <div class="card-icon">
+              <img src="https://i.postimg.cc/Y9C14PR2/jquery.png" alt="jQuery">
+            </div>
+          </div>
+        </li>
+
+        <li>
+          <div class="skills-card">
+            <div class="tooltip">Bootstrap</div>
+            <div class="card-icon">
+              <img src="https://i.postimg.cc/Fzf3pJw2/bootstrap.png" alt="Bootstrap">
+            </div>
+          </div>
+        </li>
+
+        <li>
+          <div class="skills-card">
+            <div class="tooltip">Flask</div>
+            <div class="card-icon">
+              <img
+                src="{{ url_for('static', filename='images/flask.png') }}"
+                alt="Flask"
+              >
+            </div>
+          </div>
+        </li>
+
+        <li>
+          <div class="skills-card">
+            <div class="tooltip">Python</div>
+            <div class="card-icon">
+              <img
+                src="{{ url_for('static', filename='images/python.png') }}"
+                alt="Python"
+              >
+            </div>
+          </div>
+        </li>
+
+        <li>
+          <div class="skills-card">
+            <div class="tooltip">MySQL</div>
+            <div class="card-icon">
+              <img
+                src="{{ url_for('static', filename='images/mysql.png') }}"
+                alt="MySQL"
+              >
+            </div>
+          </div>
+        </li>
+
+      </ul>
+
+
+      <!-- TOOLS LIST -->
+      <ul class="tools-list">
+
+        <li>
+          <div class="skills-card">
+            <div class="tooltip">AJAX</div>
+            <div class="card-icon">
+              <img src="https://i.postimg.cc/FHSDb1Sf/ajax.png" alt="AJAX">
+            </div>
+          </div>
+        </li>
+
+        <li>
+          <div class="skills-card">
+            <div class="tooltip">Git</div>
+            <div class="card-icon">
+              <img src="https://i.postimg.cc/Gp5FZCv0/git.png" alt="Git">
+            </div>
+          </div>
+        </li>
+
+        <li>
+          <div class="skills-card">
+            <div class="tooltip">npm</div>
+            <div class="card-icon">
+              <img src="https://i.postimg.cc/wjxDMvV8/npm.png" alt="npm">
+            </div>
+          </div>
+        </li>
+
+        <li>
+          <div class="skills-card">
+            <div class="tooltip">Command Line</div>
+            <div class="card-icon">
+              <img src="https://i.postimg.cc/VNrr0b0T/command.png" alt="Command Line">
+            </div>
+          </div>
+        </li>
+
+        <li>
+          <div class="skills-card">
+            <div class="tooltip">VS Code</div>
+            <div class="card-icon">
+              <img src="https://i.postimg.cc/zvXqW9PB/vs-code.png" alt="VS Code">
+            </div>
+          </div>
+        </li>
+
+        <li>
+          <div class="skills-card">
+            <div class="tooltip">Google</div>
+            <div class="card-icon">
+              <img
+                src="{{ url_for('static', filename='images/google.png') }}"
+                alt="Google"
+              >
+            </div>
+          </div>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </section>
+
+
+  <!-- PORTFOLIO / MY WORK SECTION -->
+  <section class="project" id="portfolio">
+
+    <ul class="project-list">
+
+      <li>
+        <div class="project-content section-content">
+
+          <p class="section-subtitle">My Works</p>
+
+          <h2 class="h3 section-title">See some of my work</h2>
+
+          <p class="section-text">
+            Explore a selection of some applications I've developed. Click on the project to view the live website.
+          </p>
+
+        </div>
+      </li>
+
+
+      <!-- CHURCH PROJECT -->
+      <li>
+        <a href="https://thecopkwabenyaenglish.org/" target="_blank" class="project-card">
+
+          <figure class="card-banner">
+            <img
+              src="{{ url_for('static', filename='images/church1.png') }}"
+              alt="Church Management System"
+              width="500"
+            >
+          </figure>
+
+          <div class="card-content">
+            <h3 class="h4 card-title">Church website & Management System</h3>
+            <time class="publish-date">November 2026</time>
+          </div>
+
+        </a>
+      </li>
+
+
+      <!-- BUILDURTEAM PROJECT -->
+      <li>
+        <a href="https://buildurteam.up.railway.app/#projects" target="_blank" class="project-card">
+
+          <figure class="card-banner">
+            <img
+              src="{{ url_for('static', filename='images/buildurteam.png') }}"
+              alt="BuildUrTeam application"
+              width="500"
+            >
+          </figure>
+
+          <div class="card-content">
+            <h3 class="h4 card-title">BuildUrTeam</h3>
+            <time class="publish-date">May 2025</time>
+          </div>
+
+        </a>
+      </li>
+
+
+      <!-- EVENTMANIA PROJECT -->
+      <li>
+        <a href="https://eventmaniagh.com/portfolio" target="_blank" class="project-card">
+
+          <figure class="card-banner">
+            <img
+              src="{{ url_for('static', filename='images/eventmania.png') }}"
+              alt="EventMania application"
+              width="500"
+            >
+          </figure>
+
+          <div class="card-content">
+            <h3 class="h4 card-title">EventMania</h3>
+            <time class="publish-date">November 2026</time>
+          </div>
+
+        </a>
+      </li>
+
+
+      <!-- SALON PROJECT -->
+      <li>
+        <a href="https://thenicsalon.up.railway.app/" target="_blank" class="project-card">
+
+          <figure class="card-banner">
+            <img
+              src="{{ url_for('static', filename='images/salon.png') }}"
+              alt="Salon Management System"
+              width="500"
+            >
+          </figure>
+
+          <div class="card-content">
+            <h3 class="h4 card-title">Salon Management System</h3>
+            <time class="publish-date">March 2026</time>
+          </div>
+
+        </a>
+      </li>
+
+
+      <!-- LOAD MORE. will be impletmented in the future when i ahve more project to show
+      <li>
+        <button class="load-more" type="button">
+          Load More Works
+        </button>
+      </li>
+
+    </ul> -->
+
+  </section>
+
+
+  <!-- CONTACT SECTION -->
+  <section class="contact" id="contact">
+
+    <div class="contact-content section-content">
+
+      <p class="section-subtitle">Contact</p>
+
+      <h2 class="h3 section-title">
+        Have a project? Drop me a message!
+      </h2>
+
+      <p class="section-text">
+        Get in touch and let me know how I can help.
+        Fill out the form and I'll get back to you in less than 24 hours.
+      </p>
+
+
+      <ul class="contact-list">
+
+        <li class="contact-list-item">
+
+          <div class="contact-item-icon">
+            <ion-icon name="location-outline"></ion-icon>
+          </div>
+
+          <div class="wrapper">
+            <h3 class="h4 contact-item-title">Location:</h3>
+            <address class="contact-info">Kwabenya -Accra, Ghana</address>
+          </div>
+
+        </li>
+
+
+        <li class="contact-list-item">
+
+          <div class="contact-item-icon">
+            <ion-icon name="call-outline"></ion-icon>
+          </div>
+
+          <div class="wrapper">
+            <h3 class="h4 contact-item-title">WhatsApp:</h3>
+            <a href="https://wa.me/233544181268" class="contact-info" target="_blank">
+              +233 544 181 268
+            </a>
+          </div>
+
+        </li>
+
+
+        <li class="contact-list-item">
+
+          <div class="contact-item-icon">
+            <ion-icon name="mail-outline"></ion-icon>
+          </div>
+
+          <div class="wrapper">
+            <h3 class="h4 contact-item-title">Email:</h3>
+            <a href="mailto:princemolly405@gmail.com" class="contact-info">
+              princemolly405@gmail.com
+            </a>
+          </div>
+
+        </li>
+
+
+        <li>
+
+          <ul class="contact-social-list">
+
+            <li>
+              <a href="https://github.com/AliensOfMars1" target="_blank" class="contact-social-link" aria-label="GitHub">
+                <div class="tooltip">GitHub</div>
+                <i class="ri-github-fill"></i>
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/prince-anane-8994021a2/" target="_blank" class="contact-social-link" aria-label="LinkedIn">
+                <div class="tooltip">LinkedIn</div>
+                <i class="ri-linkedin-fill"></i>
+              </a>
+            </li>
+
+            <li>
+              <a href="https://wa.me/233544181268" target="_blank" class="contact-social-link" aria-label="WhatsApp">
+                <div class="tooltip">WhatsApp</div>
+                <i class="ri-whatsapp-fill"></i>
+              </a>
+            </li>            
+
+
+
+          </ul>
+
+        </li>
+
+      </ul>
+
+    </div>
+
+
+    <!-- CONTACT FORM -->
+    <form action="{{ url_for('contact') }}" method="POST" class="contact-form">
+
+      <div class="form-wrapper">
+
+        <label for="name" class="form-label">Name</label>
+
+        <div class="input-wrapper">
+          <input
+            type="text"
+            name="name"
+            id="name"
+            required
+            maxlength="100"
+            placeholder="Your name"
+            class="input-field"
+          >
+          <ion-icon name="person-outline"></ion-icon>
+        </div>
+
+      </div>
+
+
+      <div class="form-wrapper">
+
+        <label for="email" class="form-label">Email</label>
+
+        <div class="input-wrapper">
+          <input
+            type="email"
+            name="email"
+            id="email"
+            required
+            maxlength="254"
+            placeholder="you@example.com"
+            class="input-field"
+          >
+          <ion-icon name="mail"></ion-icon>
+        </div>
+
+      </div>
+
+
+      <div class="form-wrapper">
+
+        <label for="phone" class="form-label">Phone (optional)</label>
+
+        <div class="input-wrapper">
+          <input
+            type="tel"
+            name="phone"
+            id="phone"
+            maxlength="40"
+            placeholder="Phone number"
+            class="input-field"
+          >
+          <ion-icon name="call"></ion-icon>
+        </div>
+
+      </div>
+
+
+      <div class="form-wrapper">
+
+        <label for="message" class="form-label">Message</label>
+
+        <div class="input-wrapper">
+          <textarea
+            name="message"
+            id="message"
+            class="input-field"
+            required
+            maxlength="5000"
+            placeholder="Write your message"
+          ></textarea>
+
+          <ion-icon name="chatbubbles"></ion-icon>
+        </div>
+
+      </div>
+
+
+      <!-- HONEYPOT SPAM PROTECTION -->
+      <div class="honeypot" aria-hidden="true">
+
+        <label for="website">Leave this field empty</label>
+
+        <input
+          type="text"
+          name="website"
+          id="website"
+          tabindex="-1"
+          autocomplete="off"
+        >
+
+      </div>
+
+
+      <button type="submit" class="btn btn-primary">
+        Send Message
+      </button>
+
+
+      <!-- FLASH MESSAGES -->
+      {% with messages = get_flashed_messages(with_categories=true) %}
+
+        {% if messages %}
+
+          {% for category, message in messages %}
+
+            <p class="form-feedback {{ category }}" role="status">
+              {{ message }}
+            </p>
+
+          {% endfor %}
+
+        {% endif %}
+
+      {% endwith %}
+
+    </form>
+
+  </section>
+
+</article>
+</main>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="container">
+
+    <p class="h1 logo">
+      <a href="#home" aria-label="Prince Anane home">
+        <img
+          src="{{ url_for('static', filename='images/logo.png') }}"
+          alt="Prince Anane logo"
+          class="logo-img logo-img--dark"
+        >
+        <img
+          src="{{ url_for('static', filename='images/logo1.png') }}"
+          alt="Prince Anane logo"
+          class="logo-img logo-img--light"
+        >
+      </a>
+    </p>
+
+    <p class="copyright">
+      &copy; <span id="year"></span>
+      Prince Anane, TheQuapTech. All rights reserved.
+    </p>
+
+  </div>
+
+</footer>
+
+
+<!-- GO TO TOP -->
+<a
+  href="#top"
+  class="go-top"
+  data-go-top
+  title="Go to Top"
+  aria-label="Go to top"
+>
+  <ion-icon name="arrow-up"></ion-icon>
+</a>
+
+
+<!-- JAVASCRIPT -->
+<script
+  src="{{ url_for('static', filename='js/app.js') }}"
+  defer
+></script>
+
+<script
+  type="module"
+  src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"
+></script>
+
+<script
+  nomodule
+  src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"
+></script>
+
+</body>
+</html>
