@@ -3,4 +3,5 @@
 .env.*.local
 venv/
 __pycache__/
-node_modules/
+node_modules/git commit -m "Remove environment secrets from tracking"
+.env
