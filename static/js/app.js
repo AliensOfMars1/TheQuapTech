@@ -1,4 +1,18 @@
 "use strict";
+
+/* After a form-submit redirect to /#contact, snap there instantly
+   instead of smooth-scrolling. Nav-link clicks stay smooth. */
+if (window.location.hash) {
+  const hashTarget = document.querySelector(window.location.hash);
+  if (hashTarget) {
+    document.documentElement.style.scrollBehavior = "auto";
+    hashTarget.scrollIntoView({ block: "start" });
+    requestAnimationFrame(() => {
+      document.documentElement.style.scrollBehavior = "";
+    });
+  }
+}
+
 const toggle = (element) => element && element.classList.toggle("active");
 
 const header = document.querySelector("[data-header]");
@@ -47,3 +61,7 @@ themeToggleBtn?.addEventListener("click", () => {
 
 const year = document.getElementById("year");
 if (year) year.textContent = new Date().getFullYear();
+
+/* Anti-bot: record when the form was rendered */
+const formTs = document.getElementById("form_ts");
+if (formTs) formTs.value = Date.now();

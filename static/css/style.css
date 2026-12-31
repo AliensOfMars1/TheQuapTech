@@ -88,7 +88,7 @@ body.light-theme {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    scroll-behavior: smooth;
+    /* scroll-behavior moved to html — see below */
 }
 
 li {
@@ -148,6 +148,7 @@ a {
 
 html {
     font-family: var(--ff-roboto);
+    scroll-behavior: smooth;
 }
 
 body {
